@@ -1,5 +1,8 @@
 # National-Cyber-League-CTF
+<img width="630" height="236" alt="image" src="https://github.com/user-attachments/assets/bb16a2ce-4643-4d69-aaa4-6fa2eddc2cf9" />
 
-<img width="395" height="205" alt="Score Card" src="https://github.com/user-attachments/assets/ae5a69c2-2029-4df3-ab44-5a4406df7a39" />
 
-<img width="527" height="492" alt="Score Card V2" src="https://github.com/user-attachments/assets/142f5714-ce4e-4c2e-b3c8-07f4c27504da" />
+This repository is dedicated to the National Cyber League CTF competition and showcases the author's results.
+
+<img width="538" height="497" alt="image" src="https://github.com/user-attachments/assets/04a9a8c0-445d-4824-8dd8-1a9ef73095e6" />
+
